@@ -1,0 +1,21 @@
+/* BASE: reinicio y accesibilidad. La cara del sitio vive en estilo.css */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; color-scheme: light; -webkit-text-size-adjust: 100%; }
+body, h1, h2, h3, h4, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+a { color: inherit; }
+button, input, textarea { font: inherit; color: inherit; }
+button, summary { cursor: pointer; }
+[hidden] { display: none !important; }
+[id] { scroll-margin-top: 96px; }
+:focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; }
+[tabindex="-1"]:focus { outline: none; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.saltar { position: absolute; left: 16px; top: -90px; z-index: 100; padding: 12px 18px; background: #fff; color: #111; }
+.saltar:focus { top: 12px; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
