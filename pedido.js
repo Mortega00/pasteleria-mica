@@ -114,6 +114,7 @@ if (typeof document !== "undefined") (function () {
         var img = crear("img");
         img.src = RAIZ + "img/" + p.foto + ".webp"; img.alt = p.alt; img.width = 680; img.height = 453; img.loading = "lazy"; img.decoding = "async";
         foto.append(img);
+        if (p.temporal) { foto.classList.add("foto-temp"); foto.append(crear("i", "", "Foto ilustrativa")); }
       } else {
         foto.classList.add("sin-foto");
         foto.append(crear("span", "", window.NEGOCIO.borrador ? "[A COMPLETAR] Foto" : p.nombre));

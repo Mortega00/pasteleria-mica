@@ -36,7 +36,7 @@ window.SITIO = (function () {
     if (!p.visible || !p.foto) return;
     var li = document.createElement("li"), a = document.createElement("a"), i = document.createElement("img"), b = document.createElement("b");
     a.href = "pedidos/index.html#p-" + p.id; i.src = raiz + "img/" + p.foto + ".webp"; i.alt = ""; i.width = 680; i.height = 453; i.loading = "lazy";
-    b.textContent = p.nombre; a.append(i, b); li.append(a); muestra.append(li);
+    b.textContent = p.nombre; a.append(i, b); if (p.temporal) { var av = document.createElement("i"); av.textContent = "Foto ilustrativa"; a.classList.add("foto-temp"); a.append(av); } li.append(a); muestra.append(li);
   });
 
   /* Menú del celular */
